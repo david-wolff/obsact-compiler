@@ -1,0 +1,25 @@
+def ligar(id_device):
+    print(id_device + " ligado!")
+
+def desligar(id_device):
+    print(id_device + " desligado!")
+
+def alerta(id_device, msg):
+    print(id_device + " recebeu o alerta:")
+    print(msg)
+
+def alerta_com_var(id_device, msg, var):
+    print(id_device + " recebeu o alerta:")
+    print(msg + " " + str(var))
+
+
+# variáveis de sensores (inicializadas com 0)
+lux = 0
+mov = 0
+
+
+# comandos gerados a partir do programa obsact
+mov = True
+lux = 50
+if (mov == True and lux < 100):
+    ligar("Sensor")

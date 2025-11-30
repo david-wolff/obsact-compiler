@@ -1,0 +1,7 @@
+dispositivos:
+    Monitor
+    Celular[movimento]
+    Termometro[temperatura]
+fimdispositivos
+
+difundir: "Temperatura alta!" -> [Monitor, Celular, Termometro];

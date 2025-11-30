@@ -1,0 +1,7 @@
+dispositivos:
+    Ventilador[potencia]
+fimdispositivos
+
+def potencia = 90;
+
+quando potencia > 80 : execute ligar em Ventilador;

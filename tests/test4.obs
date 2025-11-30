@@ -1,0 +1,9 @@
+dispositivos:
+    Sensor[mov]
+    LDR[lux]
+fimdispositivos
+
+def mov = TRUE;
+def lux = 50;
+
+quando mov == TRUE AND lux < 100 : execute ligar em Sensor;

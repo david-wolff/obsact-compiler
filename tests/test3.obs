@@ -1,0 +1,7 @@
+dispositivos:
+    Lampada[potencia]
+fimdispositivos
+
+def potencia = 30;
+
+quando potencia > 50 : execute ligar em Lampada; senao execute desligar em Lampada;

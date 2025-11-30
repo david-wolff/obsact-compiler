@@ -1,0 +1,23 @@
+# venv
+venv/
+.env/
+
+# arquivos gerados
+saida.py
+parsetab.py
+parser.out
+
+# caches do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# resultados de testes
+tests/results.txt

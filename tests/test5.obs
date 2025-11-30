@@ -1,0 +1,8 @@
+dispositivos:
+    Termometro[temperatura]
+fimdispositivos
+
+def temperatura = 37;
+
+alerta para Termometro: "Temperatura está normal";
+alerta para Termometro: "Temperatura em", temperatura;

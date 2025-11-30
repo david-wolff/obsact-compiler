@@ -1,0 +1,7 @@
+dispositivos:
+    Lampada[estado]
+fimdispositivos
+
+def estado = 1;
+
+execute ligar em Lampada;

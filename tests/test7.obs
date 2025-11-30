@@ -1,0 +1,8 @@
+dispositivos:
+    Monitor
+    Celular[movimento]
+fimdispositivos
+
+def movimento = TRUE;
+
+difundir: "Movimento detectado" movimento -> [Monitor, Celular];

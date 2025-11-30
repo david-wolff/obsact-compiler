@@ -1,0 +1,14 @@
+dispositivos:
+    Termometro[temperatura]
+    Monitor
+fimdispositivos
+
+def temperatura = 40;
+
+quando temperatura > 30 : execute ligar em Termometro;
+
+alerta para Termometro: "Temperatura alta!";
+alerta para Termometro: "Temperatura em", temperatura;
+
+difundir: "Temperatura alta!" -> [Monitor, Termometro];
+difundir: "Temperatura em " temperatura -> [Monitor, Termometro];
